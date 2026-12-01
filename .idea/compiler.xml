@@ -6,8 +6,14 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="temporal-hello-world" />
+        <module name="temporal-workflow" />
+        <module name="drone-service" />
+        <module name="shared-proto" />
+        <module name="db-service" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="temporal-hello-world" target="1.5" />
+    </bytecodeTargetLevel>
   </component>
 </project>

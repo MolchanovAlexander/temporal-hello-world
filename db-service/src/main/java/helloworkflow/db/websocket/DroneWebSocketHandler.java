@@ -1,4 +1,4 @@
-package helloworkflow.db;
+package helloworkflow.db.websocket;
 
 import java.io.IOException;
 import java.util.Set;

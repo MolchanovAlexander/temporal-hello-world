@@ -6,7 +6,8 @@ option java_package = "helloworkflow.drone.proto";
 option java_multiple_files = true;
 
 message DronePosition {
-  int64 id = 1;
+  int64 timestamp = 1;
   string pos1 = 2;
   string pos2 = 3;
+  string drone_id = 4;
 }

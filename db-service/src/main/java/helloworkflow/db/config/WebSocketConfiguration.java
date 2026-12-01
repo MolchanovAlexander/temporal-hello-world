@@ -1,5 +1,6 @@
-package helloworkflow.db;
+package helloworkflow.db.config;
 
+import helloworkflow.db.websocket.DroneWebSocketHandler;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.socket.config.annotation.EnableWebSocket;
 import org.springframework.web.socket.config.annotation.WebSocketConfigurer;
@@ -16,6 +17,7 @@ public class WebSocketConfiguration implements WebSocketConfigurer {
 
   @Override
   public void registerWebSocketHandlers(WebSocketHandlerRegistry registry) {
-    registry.addHandler(handler, "/ws");
+    registry.addHandler(handler, "/ws")
+        .setAllowedOrigins("https://websocketking.com");
   }
 }
